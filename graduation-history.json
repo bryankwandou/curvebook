@@ -1,6 +1,6 @@
 {
   "rule": "listing = price moves 1.25x or less from open to graduation, or the graduation threshold is under 0.01 of the quote token",
-  "ranAt": "2026-11-27T12:22:51.885Z",
+  "ranAt": "2026-11-28T11:49:04.725Z",
   "days": [
     {
       "date": "2026-10-10",
@@ -784,6 +784,22 @@
       "undecoded": 25,
       "lpMostlyWithdrawable": 1094,
       "lpAllLocked": 739,
+      "mintAuthorityKept": 0
+    },
+    {
+      "date": "2026-11-28",
+      "ranAt": "2026-11-28T11:49:04.725Z",
+      "window": {
+        "from": "2025-05-18T16:52:27.000Z",
+        "to": "2026-11-28T11:41:53.000Z"
+      },
+      "coveredSince": "2026-11-28T08:29:31.000Z",
+      "configs": 704,
+      "graduations": 1876,
+      "listings": 1077,
+      "undecoded": 25,
+      "lpMostlyWithdrawable": 1112,
+      "lpAllLocked": 738,
       "mintAuthorityKept": 0
     }
   ]
