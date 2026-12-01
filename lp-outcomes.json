@@ -1,8 +1,8 @@
 {
   "cluster": "mainnet-beta",
   "mode": "read-only (DAMM v2 pool accounts, DAMM v1 LP mint supply)",
-  "ranAt": "2026-11-30T14:10:01.673Z",
-  "scannedAt": "2026-11-30T13:42:36.932Z",
+  "ranAt": "2026-12-01T21:32:55.820Z",
+  "scannedAt": "2026-12-01T21:05:45.432Z",
   "method": "Per graduation, at pool level: liquidity the migration put in (DAMM v2 migration events, or DAMM v1 LP minted) vs the pool liquidity or LP supply today. Withdrawn = the drop, capped at the share the config left withdrawable. Later additions hide withdrawals, so it is a lower bound. Control: pools on configs that lock 100% must show no drop.",
   "classes": {
     "open": "config leaves 50% or more of the graduation LP not permanently locked, no vesting schedule",
@@ -11,38 +11,38 @@
     "locked": "config permanently locks 100% (control: should show no loss)"
   },
   "all": {
-    "graduations": 1854,
-    "pulled": 711,
+    "graduations": 1859,
+    "pulled": 710,
     "someWithdrawn": 900,
-    "meanWithdrawablePct": 54.8,
-    "meanWithdrawnPct": 44.1,
+    "meanWithdrawablePct": 54.5,
+    "meanWithdrawnPct": 44,
     "lostHalfOrMore": 899,
     "lostAny10Pct": 908,
     "meanGonePct": 44.2,
-    "medianHoursSinceGraduation": 1997
+    "medianHoursSinceGraduation": 2027
   },
   "byClass": {
     "open": {
-      "graduations": 888,
+      "graduations": 880,
       "pulled": 689,
       "someWithdrawn": 692,
-      "meanWithdrawablePct": 90.2,
-      "meanWithdrawnPct": 70.9,
+      "meanWithdrawablePct": 90.3,
+      "meanWithdrawnPct": 71.7,
       "lostHalfOrMore": 690,
       "lostAny10Pct": 692,
-      "meanGonePct": 71,
-      "medianHoursSinceGraduation": 2034
+      "meanGonePct": 71.7,
+      "medianHoursSinceGraduation": 2066
     },
     "vesting": {
-      "graduations": 215,
-      "pulled": 22,
+      "graduations": 219,
+      "pulled": 21,
       "someWithdrawn": 208,
       "meanWithdrawablePct": 100,
-      "meanWithdrawnPct": 87,
+      "meanWithdrawnPct": 85.4,
       "lostHalfOrMore": 207,
       "lostAny10Pct": 208,
-      "meanGonePct": 87,
-      "medianHoursSinceGraduation": 2
+      "meanGonePct": 85.4,
+      "medianHoursSinceGraduation": 1
     },
     "partial": {
       "graduations": 1,
@@ -53,10 +53,10 @@
       "lostHalfOrMore": 0,
       "lostAny10Pct": 0,
       "meanGonePct": 0,
-      "medianHoursSinceGraduation": 11197
+      "medianHoursSinceGraduation": 11229
     },
     "locked": {
-      "graduations": 750,
+      "graduations": 759,
       "pulled": 0,
       "someWithdrawn": 0,
       "meanWithdrawablePct": 0,
@@ -64,20 +64,20 @@
       "lostHalfOrMore": 2,
       "lostAny10Pct": 8,
       "meanGonePct": 0.4,
-      "medianHoursSinceGraduation": 1595
+      "medianHoursSinceGraduation": 1617
     }
   },
   "byKind": {
     "damm_v2": {
-      "graduations": 1051,
-      "pulled": 148,
+      "graduations": 1056,
+      "pulled": 147,
       "someWithdrawn": 337,
-      "meanWithdrawablePct": 43.5,
+      "meanWithdrawablePct": 43.1,
       "meanWithdrawnPct": 28.6,
       "lostHalfOrMore": 334,
       "lostAny10Pct": 337,
       "meanGonePct": 28.6,
-      "medianHoursSinceGraduation": 785
+      "medianHoursSinceGraduation": 799
     },
     "damm_v1": {
       "graduations": 803,
@@ -88,20 +88,20 @@
       "lostHalfOrMore": 565,
       "lostAny10Pct": 571,
       "meanGonePct": 64.6,
-      "medianHoursSinceGraduation": 6543
+      "medianHoursSinceGraduation": 6574
     }
   },
-  "measured": 1854,
-  "skipped": 24,
+  "measured": 1859,
+  "skipped": 23,
   "pulls": {
     "method": "DAMM v2 pools that lost half or more: the first removeLiquidity/removeAllLiquidity on the DAMM pool after the migration, among its first 40 transactions",
     "pools": 334,
-    "found": 123,
-    "later": 211,
-    "medianMinutes": 2.3,
-    "within10Minutes": 87,
-    "withinHour": 108,
-    "withinDay": 117
+    "found": 114,
+    "later": 220,
+    "medianMinutes": 3.5,
+    "within10Minutes": 77,
+    "withinHour": 99,
+    "withinDay": 107
   },
   "byConfig": [
     {
@@ -182,18 +182,18 @@
       "cls": "locked"
     },
     {
+      "config": "HMZp5aqadH9W17fuH1AiqptGWVn1cR2XQ5BZfBbgfZQx",
+      "graduations": 32,
+      "lostHalfOrMore": 0,
+      "kind": "damm_v2",
+      "cls": "locked"
+    },
+    {
       "config": "FZCnYowPuXQeWj4BnNi177VGhaKupmkeAd5fpYwdJt4b",
       "graduations": 30,
       "lostHalfOrMore": 0,
       "kind": "damm_v2",
       "cls": "open"
-    },
-    {
-      "config": "HMZp5aqadH9W17fuH1AiqptGWVn1cR2XQ5BZfBbgfZQx",
-      "graduations": 29,
-      "lostHalfOrMore": 0,
-      "kind": "damm_v2",
-      "cls": "locked"
     },
     {
       "config": "GQygyqbS7GuLkmcx29YX4QxpUMEJjdYGkfuFVjo9HM4S",
@@ -204,17 +204,10 @@
     },
     {
       "config": "FaVs18SB39CWuCGmAqn7UrgtdddeFTmZBQxMfcHR7DSQ",
-      "graduations": 21,
-      "lostHalfOrMore": 21,
+      "graduations": 24,
+      "lostHalfOrMore": 24,
       "kind": "damm_v2",
       "cls": "open"
-    },
-    {
-      "config": "84enAjcBpPdXqTR2odRc4XeVEwUEcHJHVPhcCgQ2kbQZ",
-      "graduations": 18,
-      "lostHalfOrMore": 17,
-      "kind": "damm_v2",
-      "cls": "vesting"
     },
     {
       "config": "8nD4AXjh8wMDdrWdbc17YBRpVfdLM9W5Jtw1Po2y9De",
@@ -224,9 +217,9 @@
       "cls": "locked"
     },
     {
-      "config": "5VUvWVGsisWjcikGJ2PkBp3gMEDgb9tqGW5u2dx2p2Cf",
-      "graduations": 14,
-      "lostHalfOrMore": 14,
+      "config": "HCysBmX3zZBYpaNy5kTNdAEowVfA64y87FiHs8LbCTKU",
+      "graduations": 10,
+      "lostHalfOrMore": 8,
       "kind": "damm_v2",
       "cls": "vesting"
     },
@@ -238,9 +231,9 @@
       "cls": "open"
     },
     {
-      "config": "HFtNpjPdi1F7d23VJov5tMGHy2dRzR2PBy43WgoHMTsk",
+      "config": "8zvcpfCns3RHcMtcsAa61fv4fWgp5f1k7p4DfZE6FNuy",
       "graduations": 9,
-      "lostHalfOrMore": 9,
+      "lostHalfOrMore": 8,
       "kind": "damm_v2",
       "cls": "vesting"
     },
@@ -278,23 +271,30 @@
       "lostHalfOrMore": 7,
       "kind": "damm_v2",
       "cls": "open"
+    },
+    {
+      "config": "9q4yEJsVqUQ4SQp24o8moARNrBFFCm1vZDKLo3KPkqTe",
+      "graduations": 7,
+      "lostHalfOrMore": 0,
+      "kind": "damm_v2",
+      "cls": "open"
     }
   ],
   "robustness": {
     "withdrawable": {
-      "configs": 264,
-      "configsWhereMostLostHalf": 168,
-      "configWeightedLostHalfPct": 63.3,
+      "configs": 266,
+      "configsWhereMostLostHalf": 174,
+      "configWeightedLostHalfPct": 64.7,
       "largestConfigShareOfPools": 17.9
     },
     "byKind": {
       "damm_v2": {
         "withdrawable": {
-          "graduations": 488,
+          "graduations": 484,
           "lostHalfOrMore": 334
         },
         "locked": {
-          "graduations": 562,
+          "graduations": 571,
           "lostHalfOrMore": 0
         }
       },
